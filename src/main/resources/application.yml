@@ -48,6 +48,10 @@ logging:
         version: ${APP_VERSION:dev}
 
 management:
+  otlp:
+    metrics:
+      export:
+        enabled: ${METRICS_OTLP_ENABLED:false}
   metrics:
     distribution:
       slo:
